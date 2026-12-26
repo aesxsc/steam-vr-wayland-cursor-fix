@@ -1,0 +1,7 @@
+SDL3_0.0.0 {
+  global:
+    SDL_WarpMouseGlobal;
+    SDL_GetGlobalMouseState;
+  local:
+    *;
+};
